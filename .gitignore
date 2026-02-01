@@ -1,0 +1,62 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# debug information files
+*.dwo
+node_modules
+node_modules/.vite/deps/webfontloader.js.map
+node_modules/.vite/deps/vuetify_lib_components_VSnackbar_index__mjs.js.map
+node_modules/.vite/deps/vuetify_lib_components_VTextField_index__mjs.js
+node_modules/.vite/deps/vuetify_lib_components_VSnackbar_index__mjs.js
+node_modules/.vite/deps/vuetify_lib_components_VGrid_index__mjs.js
+node_modules/.vite/deps/vuetify_lib_components_VForm_index__mjs.js
+node_modules/.vite/deps/vuetify_lib_components_VCard_index__mjs.js.map
+node_modules/.vite/deps/vuetify_lib_components_VCard_index__mjs.js
+node_modules/.vite/deps/vuetify_lib_components_VBtn_index__mjs.js
+node_modules/.vite/deps/vuetify_components_VDataTable.js
+node_modules/.vite/deps/vuetify.js
+node_modules/.vite/deps/vue.js
+node_modules/.vite/deps/vue-router.js
+node_modules/.vite/deps/v-money3.js.map
+node_modules/.vite/deps/v-money3.js
+node_modules/.vite/deps/pinia.js.map
+node_modules/.vite/deps/pinia.js
+node_modules/.vite/deps/axios.js.map
+node_modules/.vite/deps/_metadata.json
+node_modules/.vite/deps/vue-router.js.map
